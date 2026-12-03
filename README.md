@@ -1,5 +1,5 @@
 
 
-<img width="830" src="https://cdn.discordapp.com/attachments/1315918155406770186/1578015199481569401/acbff99498644b1613656418f8e3b38d_4.gif?ex=6b12a8ad&is=6b11572d&hm=daec253be769297b7c9817f563d93f76f6278ae503fd53601fd3788382853a16&" alt="Markdown">
+<img width="830" src="https://cdn.discordapp.com/attachments/1315918155406770186/1578030296014782504/Untitled544_20261203204743.png?ex=6b12b6bc&is=6b11653c&hm=9824bc20746d246b81bae1a95a196b5c25d1f7820386502c4a92481a54b0b35a&" alt="Markdown">
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
