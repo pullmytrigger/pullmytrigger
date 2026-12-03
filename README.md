@@ -1,5 +1,5 @@
 
 
-<img width="830" src="https://cdn.discordapp.com/attachments/1315918155406770186/1578030296014782504/Untitled544_20261203204743.png?ex=6b12b6bc&is=6b11653c&hm=9824bc20746d246b81bae1a95a196b5c25d1f7820386502c4a92481a54b0b35a&" alt="Markdown">
+<img width="830" src="https://cdn.discordapp.com/attachments/1315918155406770186/1578031767472836790/Untitled517.png?ex=6b12b81b&is=6b11669b&hm=d74c612b24f31eeb4d3b2d8a0563fd55db714220760ca7ff48ca606f7135e644&" alt="Markdown">
 
-⠀⠀⠀⠀⠀⠀kill gh repos im so fried how do i do this okay okag
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀wip
