@@ -27,7 +27,7 @@ i tend to be 'moody' (dissociating , sometimes crying etc) often so i may be **s
 [sign dat ata!!](https://cuteranpo.atabook.org/)
 </details>
 
-<table>
+<table align="center">
   <tr>
     <td align="center">
       <img src="https://files.catbox.moe/iffrvd.jpg" width="120" />
