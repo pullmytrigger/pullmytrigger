@@ -4,8 +4,8 @@
 
 <div align="center">
 
-### self-sabotage is a sweet romance . .
-***nini**  ,  nia  or  ryuu*  ㅤ/ᐠ - ˕ -マ
+#### self-sabotage is a sweet romance . .
+**nini**ㅤ,niaㅤorㅤryuu*ㅤ/ᐠ - ˕ -マ
 
 
 </div>
