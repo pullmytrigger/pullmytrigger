@@ -29,7 +29,7 @@ i tend to be 'moody' (dissociating , sometimes crying etc) often so i may be **s
 
 <table>
   <tr>
-    <td width="25%"></td>
+    <td width="150">&nbsp;</td>
     <td align="center">
       <img src="https://files.catbox.moe/iffrvd.jpg" width="110" alt="Album Cover" /><br>
       <sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub>
@@ -40,10 +40,9 @@ i tend to be 'moody' (dissociating , sometimes crying etc) often so i may be **s
       ◀◀ &nbsp; <b>▶ Play</b> &nbsp; ▶▶<br>
       <sub>━━━━━━━━●━━━━━</sub>
     </td>
-    <td width="25%"></td>
+    <td width="150">&nbsp;</td>
   </tr>
 </table>
-
 
 
 </div>
