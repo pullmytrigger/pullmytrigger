@@ -21,7 +21,8 @@ i tend to be 'moody' (dissociating , sometimes crying etc) often so i may be **s
 <details>
   <summary>links!!</summary>
   <br>
-  test
+
+[currently doing..](https://guns.lol/yurisouheki)
 </details>
 
 
