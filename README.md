@@ -22,8 +22,25 @@ i tend to be 'moody' (dissociating , sometimes crying etc) often so i may be **s
   <summary>links!!</summary>
   <br>
 
-[currently doing..](https://guns.lol/yurisouheki)
+[currently involved in..](https://guns.lol/yurisouheki)
+
+[sign dat ata!!](https://cuteranpo.atabook.org/)
 </details>
+
+<table>
+  <tr>
+    <td width="90">
+      <a href="https://youtu.be/vDhdOWsNUVY?si=hJtrxHeDRFlvggkM">
+        <img src="https://cdn.discordapp.com/attachments/1315918155406770186/1578434823826047106/42ea148a94f789674506c55956ec903d.jpg?ex=6b142f7b&is=6b12ddfb&hm=24cafb91d691fa7778781207cb43beeb5f5bb6546993c2aa2613e2e4fd3d44c5&" width="80" height="80" alt="Album Cover" />
+      </a>
+    </td>
+    <td align="left" width="380">
+      <b><a href="https://youtu.be/vDhdOWsNUVY?si=hJtrxHeDRFlvggkM">residue</a></b><br>
+      <sub>midnight fusic</sub><br>
+      <sub>◀◀ &nbsp;&nbsp; <b>▶ Play</b> &nbsp;&nbsp; ▶▶ &nbsp; ━━━━━━━━━━━●━━━━━━━<</sub>
+    </td>
+  </tr>
+</table>
 
 
 
