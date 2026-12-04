@@ -8,7 +8,9 @@
 **nini**ㅤ,ㅤniaㅤorㅤryuuㅤ/ᐠ - ˕ -マ<br>
 5teenㅤ,ㅤ02juneㅤ,ㅤshe / they / anyㅤprns<br>
 
-if i do not respond, i am most likely afk or offtab. (w2i!!) usually slow responses.<br>
+if i do not respond, i am most likely afk , offtab (w2i!!) or asleep. usually slow responses.<br>
+
+i tend to be 'moody' (dissociating, sometimes crying etc) often so i may be sv / nv (semi-verbal/non-verbal)<br>
 
 **please respect my boundaries**; if i am uncomfortable and you continue to persist, i will have to hide or block.<br>
 
