@@ -30,7 +30,7 @@ i tend to be 'moody' (dissociating , sometimes crying etc) often so i may be **s
 <table>
   <tr>
     <td>
-      <img src="https://cdn.discordapp.com/attachments/1315918155406770186/1578434823826047106/42ea148a94f789674506c55956ec903d.jpg?ex=6b142f7b&is=6b12ddfb&hm=24cafb91d691fa7778781207cb43beeb5f5bb6546993c2aa2613e2e4fd3d44c5&" width="120" />
+      <img src="https://files.catbox.moe/iffrvd.jpg" width="120" />
     </td>
     <td align="left">
       <b><a href="https://youtu.be/vDhdOWsNUVY?si=hJtrxHeDRFlvggkM">residue</a></b><br>
