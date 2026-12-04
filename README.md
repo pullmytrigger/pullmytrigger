@@ -4,7 +4,8 @@
 
 <div align="center">
 
-### this is nini speaking !!
-test wip ok
+### self-sabotage is a sweet romance . .
+***nini**  ,  nia  or  ryuu*  ㅤ/ᐠ - ˕ -マ
+
 
 </div>
