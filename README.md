@@ -8,7 +8,7 @@
 **nini**ㅤ,ㅤniaㅤorㅤryuuㅤ/ᐠ - ˕ -マ<br>
 5teenㅤ,ㅤ02juneㅤ,ㅤshe / they / anyㅤprns<br>
 
-c+h is *HEAVILY* encouraged , regardless if i have dni+ on!! **(UNLESS stated otherwise; may avoid cuds)** i love making new friends!! <33
+c+h is *HEAVILY* encouraged , regardless if i have dni/iwc+ on!! **(UNLESS stated otherwise; may avoid cuds)** i love making new friends!! <33
 
 if i do not respond , i am most likely afk , offtab **(w2i!!)** or asleep. usually slow responses.<br>
 
