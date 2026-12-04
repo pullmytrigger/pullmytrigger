@@ -2,4 +2,8 @@
 
 <img width="830" src="https://cdn.discordapp.com/attachments/1315918155406770186/1578031767472836790/Untitled517.png?ex=6b12b81b&is=6b11669b&hm=d74c612b24f31eeb4d3b2d8a0563fd55db714220760ca7ff48ca606f7135e644&" alt="Markdown">
 
-*this is a heavy wip because idk whatthehellto do so ok!*
+<div align="center">
+
+## goo
+
+</div>
