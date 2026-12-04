@@ -8,9 +8,11 @@
 **nini**ㅤ,ㅤniaㅤorㅤryuuㅤ/ᐠ - ˕ -マ<br>
 5teenㅤ,ㅤ02juneㅤ,ㅤshe / they / anyㅤprns<br>
 
-please respect my boundaries; if i am uncomfortable with chatting and you continue to persist, i will have to hide or block.<br>
+if i do not respond, i am most likely afk or offtab. (w2i!!) usually slow responses.<br>
 
-test
+**please respect my boundaries**; if i am uncomfortable and you continue to persist, i will have to hide or block.<br>
+
+
 
 
 
