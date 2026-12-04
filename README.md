@@ -27,13 +27,15 @@ i tend to be 'moody' (dissociating , sometimes crying etc) often so i may be **s
 [sign dat ata!!](https://cuteranpo.atabook.org/)
 </details>
 
+now playing . . <ins>Residue by Midnight Fusic</ins>
+<br><br> —
 
 <p align="center">
   <img src="https://files.catbox.moe/iffrvd.jpg" width="110" alt="Album Cover" />
   <br>
   <b><a href="https://open.spotify.com/track/3FqdsybsFLPLP9z6cvgRNl?si=b8GJSHKySgurce9D6W20Vg&utm_source=copy-link&sci=spotify%3Acard-config%3A3DwxLseqOygWYlpjCP7KcO">residue</a></b><br>
   <sub>midnight fusic</sub><br>
-  ◀◀ &nbsp; <b>▶ Play</b> &nbsp; ▶▶<br>
+  ◀◀ &nbsp; <b> play it!</b> &nbsp; ▶▶<br>
   <sub>━━━━━━━━●━━━━━</sub>
 </p>
 
