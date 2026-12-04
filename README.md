@@ -6,7 +6,7 @@
 
 #### self-sabotage is a sweet romance . .
 **nini**ㅤ,ㅤniaㅤorㅤryuuㅤ/ᐠ - ˕ -マ<br>
-5teenㅤ,ㅤ02juneㅤ,ㅤshe / they /ㅤanyㅤprns<br>
+5teenㅤ,ㅤ02juneㅤ,ㅤshe / they / anyㅤprns<br>
 
 
 
