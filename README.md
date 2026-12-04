@@ -5,7 +5,7 @@
 <div align="center">
 
 #### self-sabotage is a sweet romance . .
-**nini**,ㅤniaㅤorㅤryuuㅤ/ᐠ - ˕ -マ
+**nini**ㅤ,ㅤniaㅤorㅤryuuㅤ/ᐠ - ˕ -マ
 
 
 </div>
