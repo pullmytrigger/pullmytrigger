@@ -8,6 +8,10 @@
 **nini**ㅤ,ㅤniaㅤorㅤryuuㅤ/ᐠ - ˕ -マ<br>
 5teenㅤ,ㅤ02juneㅤ,ㅤshe / they / anyㅤprns<br>
 
+please respect my boundaries; if i am uncomfortable with chatting and you continue to persist, i will have to hide or block.<br>
+
+test
+
 
 
 
