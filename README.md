@@ -21,7 +21,7 @@ i tend to be 'moody' (dissociating , sometimes crying etc) often so i may be **s
 
 
 
-<img src="https://cdn.discordapp.com/attachments/1315918155406770186/1578422083204030494/72f40185b44783100333fee7bd0be96a.gif?ex=6b14239e&is=6b12d21e&hm=6570dc88fea81087c9ce4f42b4e8719153047e8ab5b457531662316ffa4bea71&" width="100%" alt="akutagawa">
+<img src="https://cdn.discordapp.com/attachments/1315918155406770186/1578423772443054271/ezgif-7801d39779387382.gif?ex=6b142531&is=6b12d3b1&hm=0488363dbedb1a302f2519e7117db250490ed5696c22c25bcc84070c3a47d577&" width="100%" alt="akutagawa">
 
 
 
