@@ -29,7 +29,7 @@ i tend to be 'moody' (dissociating , sometimes crying etc) often so i may be **s
 
 <table>
   <tr>
-    <td>
+    <td align="center">
       <img src="https://files.catbox.moe/iffrvd.jpg" width="120" />
     </td>
     <td align="left">
