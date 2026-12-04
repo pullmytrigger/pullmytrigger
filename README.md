@@ -36,7 +36,7 @@ i tend to be 'moody' (dissociating , sometimes crying etc) often so i may be **s
       <b><a href="https://youtu.be/vDhdOWsNUVY?si=hJtrxHeDRFlvggkM">residue</a></b><br>
       <sub>midnight fusic</sub><br><br>
       ◀◀ &nbsp;&nbsp; <b>▶ Play</b> &nbsp;&nbsp; ▶▶<br>
-      <sub>━━━━━━━━━━━━━━━━●━━━━━━━━</sub>
+      <sub>━━━━━━━━●━━━━</sub>
     </td>
   </tr>
 </table>
