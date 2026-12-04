@@ -10,11 +10,11 @@
 
 c+h is *HEAVILY* encouraged , regardless if i have dni+ on!! **(UNLESS stated otherwise; may avoid cuds)** i love making new friends!! <33
 
-if i do not respond, i am most likely afk , offtab **(w2i!!)** or asleep. usually slow responses.<br>
+if i do not respond , i am most likely afk , offtab **(w2i!!)** or asleep. usually slow responses.<br>
 
-i tend to be 'moody' (dissociating, sometimes crying etc) often so i may be **sv / nv** (semi-verbal/non-verbal) i may also avoid crowds / large groups *(may sometimes include party)* if i am in such a mood.<br>
+i tend to be 'moody' (dissociating , sometimes crying etc) often so i may be **sv / nv** (semi-verbal / non-verbal) i may also avoid crowds / large groups *(may sometimes include party)* if i am in such a mood.<br>
 
-**please respect my boundaries**; if i am uncomfortable and you continue to persist, i will have to hide or block.<br>
+**please respect my boundaries**; if i am uncomfortable and you continue to persist , i will have to hide or block.<br>
 
 
 
