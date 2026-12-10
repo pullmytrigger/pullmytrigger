@@ -1,6 +1,6 @@
 
 
-<img width="830" src="https://cdn.discordapp.com/attachments/1315918155406770186/1578031767472836790/Untitled517.png?ex=6b12b81b&is=6b11669b&hm=d74c612b24f31eeb4d3b2d8a0563fd55db714220760ca7ff48ca606f7135e644&" alt="Markdown">
+<img width="830" src="https://files.catbox.moe/cc5m6c.png" alt="Markdown">
 
 <div align="center">
 
@@ -23,7 +23,7 @@ now playing . . <ins>Residue by Midnight Fusic</ins>
 <br><br> —
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/664b827f-fc03-4184-bbdd-a389f97b4d93" width="110" alt="Album Cover"/>
+  <img src="https://files.catbox.moe/ni5y6x.jpg" width="110" alt="Album Cover"/>
   <br>
   <b><a href="https://open.spotify.com/track/3FqdsybsFLPLP9z6cvgRNl?si=b8GJSHKySgurce9D6W20Vg&utm_source=copy-link&sci=spotify%3Acard-config%3A3DwxLseqOygWYlpjCP7KcO">residue</a></b><br>
   <sub>midnight fusic</sub><br>
@@ -33,7 +33,7 @@ now playing . . <ins>Residue by Midnight Fusic</ins>
 
 
 
-<img src="https://cdn.discordapp.com/attachments/1315918155406770186/1578423772443054271/ezgif-7801d39779387382.gif?ex=6b142531&is=6b12d3b1&hm=0488363dbedb1a302f2519e7117db250490ed5696c22c25bcc84070c3a47d577&" width="100%" alt="akutagawa">
+<img src="https://files.catbox.moe/6u58z8.gif" width="100%" alt="akutagawa">
 <details>
   <summary>links!!</summary>
   <br>
