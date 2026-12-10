@@ -33,7 +33,7 @@ now playing . . <ins>Residue by Midnight Fusic</ins>
 
 
 
-<img src="https://files.catbox.moe/6u58z8.gif" width="100%" alt="akutagawa">
+<img src="https://files.catbox.moe/7wbl8v.gif" width="100%" alt="ranpo">
 <details>
   <summary>links!!</summary>
   <br>
