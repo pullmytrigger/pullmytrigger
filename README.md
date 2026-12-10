@@ -1,6 +1,6 @@
 
 
-<img width="830" src="https://files.catbox.moe/cc5m6c.png" alt="Markdown">
+<img width="700" src="https://files.catbox.moe/cc5m6c.png" alt="Markdown">
 
 <div align="center">
 
