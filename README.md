@@ -18,7 +18,7 @@ i tend to be 'moody' (dissociating , crying etc) often so i may be **sv / nv** (
 
 ฅ(ᵔ꒳ ᵔマ.ᐟ
 <br><br>
-<img src="https://files.catbox.moe/7wbl8v.gif" width="100%" alt="ranpo">
+<img src="https://files.catbox.moe/7wbl8v.gif" width="80%" alt="ranpo">
 <details>
   <summary>links!!</summary>
   <br>
